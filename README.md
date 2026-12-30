@@ -2,7 +2,7 @@
 
 ## 紹介動画
 
-https://github.com/user-attachments/assets/c5b0088a-6556-4d62-a773-aa84f0fa347f
+https://github.com/user-attachments/assets/34bb164e-f1e1-4674-a088-1688351dcdf0
 
 An exploratory comparison of spiking-neural-network and CNN models for ECG anomaly detection using MIT-BIH beats. The repository includes historical Fold 0 results and a corrected patient-aware evaluation protocol that has not yet been run; the historical results are not independent-test performance.
 MIT-BIH ECG beatsを用い、時間軸SNNとCNNベースラインを比較する研究試作です。Graded Delta encoding、クラス不均衡、閾値選択、計算量を検討しました。
